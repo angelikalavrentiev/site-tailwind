@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="script.js" defer> </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+        }
+    </script>
+</head>
+<body class="dark:bg-gray-900 dark:text-white transition-colors duration-500">
+    <header class="bg-yellow-500 p-4 flex items-center justify-between dark:bg-yellow-600">
+        <div class="flex items-center gap-2">
+            <span class="text-black text-xl">🎮</span>
+            <span class="font-mono text-black text-2xl font-bold">Pixelia</span>
+        </div>
+        <nav id="menu" class="hidden md:flex flex-col md:flex-row md:space-x-6 text-sm font-medium absolute md:static bg-white dark:bg-gray-700 w-full left-0 top-16 md:w-auto md:bg-transparent p-4 md:p-0 shadow md:shadow-none z-50">
+            <ul class="flex gap-6 text-black font-semibold dark:bg-gray-700 dark:text-white">
+                <li><a href="index.html" class="block py-2 hover:text-indigo-600 hover:underline">Accueil</a></li>
+                <li><a href="galerie.html" class="block py-2 hover:text-indigo-600 hover:underline">Galerie</a></li>
+                <li><a href="contact.html" class="block py-2 hover:text-indigo-600 hover:underline">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="flex items-center gap-4">
+            <button id="burger" class="md:hidden text-gray-900 dark:text-white text-3xl focus:outline-none">
+                &#9776;
+            </button>
+            <button id="toggleDarkMode" class="bg-gray-300 dark:bg-gray-800 text-gray-800 dark:text-gray-200 p-2 rounded-full shadow-lg hover:bg-gray-300 dark:hoverbg-gray-700 transition-colors duration-300">
+                🌓
+            </button>
+        </div>
+    </header>
+    <div>
+        <h1 class="font-bold text-xl text-center p-8">Contactez-nous!</h1>
+        <form class="dark:bg-gray-600 border border-gray-300 p-5 m-4 mb-6 rounded flex flex-col md:w-3/5 md:mx-auto">
+            <label class="block mb-4">
+                <span class="text-gray-700 dark:text-gray-300">Prénom:</span>
+                <input type="text" class="mt-1 block w-full p-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-yellow-500 dark:bg-gray-800 dark:border-gray-900 dark:placeholder-gray-400 dark:text-white">
+            </label>
+            <label class="block mb-4">
+                <span class="text-gray-700 dark:text-gray-300">Nom:</span>
+                <input type="text" class="mt-1 block w-full p-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-yellow-500 dark:bg-gray-800 dark:border-gray-900 dark:placeholder-gray-400 dark:text-white">
+            </label>
+            <label class="block mb-4">
+                <span class="text-gray-700 dark:text-gray-300">E-mail:</span>
+                <input type="text" class="mt-1 block w-full p-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-yellow-500 dark:bg-gray-800 dark:border-gray-900 dark:placeholder-gray-400 dark:text-white">
+            </label>
+            <label class="block mb-4">
+                <span class="text-gray-700 dark:text-gray-300">Sujet:</span>
+                <input type="list" class="mt-1 block w-full p-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-yellow-500 dark:bg-gray-800 dark:border-gray-900 dark:placeholder-gray-400 dark:text-white" list="sujets">
+                <datalist id="sujets">
+                    <option value="Question générale">
+                    <option value="Problème technique">
+                    <option value="Feedback">
+                    <option value="Autre">
+            </label>
+            <label class="block mb-4">
+                <span class="text-gray-700 dark:text-gray-300">Message:</span>
+                <textarea class="mt-1 block w-full p-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-yellow-500 dark:bg-gray-800 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white" rows="4"></textarea>
+            </label>
+            <div class="text-center p-4">
+            <button
+            type="submit"
+            class=" text-center rounded px-4 py-2 bg-yellow-400 text-gray-900 font-semibold hover:bg-yellow-500 transition-colors"
+            >
+            Envoyer
+            </button>
+            </div>
+        </form>
+    </div>
+    <footer class="p-5 dark:bg-gray-900">
+        <p class="text-center text-gray-600 dark:text-gray-300">Merci de soutenir Pixelia!</p>
+    </footer>
+</body>
+</html>

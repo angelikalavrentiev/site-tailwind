@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TP Tailwind</title>
+    <script src="script.js" defer> </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+        }
+    </script>
+</head>
+<body>
+    <header class="bg-yellow-500 p-4 flex items-center justify-between dark:bg-yellow-600">
+        <div class="flex items-center gap-2">
+            <span class="text-black text-xl">🎮</span>
+            <span class="font-mono text-black text-2xl font-bold">Pixelia</span>
+        </div>
+        <nav id="menu" class="hidden md:flex flex-col md:flex-row md:space-x-6 text-sm font-medium absolute md:static bg-white dark:bg-gray-700 w-full left-0 top-16 md:w-auto md:bg-transparent p-4 md:p-0 shadow md:shadow-none z-50">
+            <ul class="flex gap-6 text-black font-semibold dark:bg-gray-700 dark:text-white">
+                <li><a href="index.html" class="block py-2 hover:text-indigo-600 hover:underline">Accueil</a></li>
+                <li><a href="galerie.html" class="block py-2 hover:text-indigo-600 hover:underline">Galerie</a></li>
+                <li><a href="contact.html" class="block py-2 hover:text-indigo-600 hover:underline">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="flex items-center gap-4">
+            <button id="burger" class="md:hidden text-gray-900 dark:text-white text-3xl focus:outline-none">
+                &#9776;
+            </button>
+            <button id="toggleDarkMode" class="bg-gray-300 dark:bg-gray-800 text-gray-800 dark:text-gray-200 p-2 rounded-full shadow-lg hover:bg-gray-300 dark:hoverbg-gray-700 transition-colors duration-300">
+                🌓
+            </button>
+        </div>
+    </header>
+    <div class=" bg-yellow-100 p-12 dark:bg-yellow-700 transition-colors duration-500">
+        <h1 class="text-center text-3xl font-bold mb-4 text-black dark:text-white">Bienvenue chez Pixelia</h1>
+        <p class="text-center dark:text-white">Explore la culture rétro gaming, redécouvre les classiques 8-bit et partage ta passion!</p>
+    </div>
+    <div class="pt-8 p-4 dark:bg-gray-900 dark:text-white">
+        <h2 class="pb-2 font-medium">Á propos de Pixelia</h2>
+        <p class="pb-4">Pixelia est une communauté dediée aux jeux rétro et à l'univers geek. Notre objectif est de réunir les passionnés autour de contenus, d'événements et de partages pixelisés!</p>
+        <div class="flex flex-col md:flex-row md:space-x-6 space-y-4 md:space-y-0">
+            <div class="bg-gray-100 dark:bg-gray-800 p-4 rounded-md flex-1 shadow-md">
+                <h3 class="text-gray-900 dark:text-white font-semibold mb-2 flex items-center gap-2">
+                <span>🎮</span> Jeux iconiques
+                </h3>
+                <p class="text-gray-600 dark:text-gray-300 text-sm">
+                Découvre ou redécouvre les jeux qui ont marqué l’histoire, de la NES à la PS1.
+                </p>
+            </div>
+            <div class="bg-gray-100 dark:bg-gray-800 p-4 rounded-md flex-1 shadow-md">
+                <h3 class="text-gray-900 dark:text-white font-semibold mb-2 flex items-center gap-2">
+                <span>👾</span> Culture Geek
+                </h3>
+                <p class="text-gray-600 dark:text-gray-300 text-sm">
+                Articles, interviews et anecdotes autour des consoles, développeurs et joueurs.
+                </p>
+            </div>
+            <div class="bg-gray-100 dark:bg-gray-800 p-4 rounded-md flex-1 shadow-md">
+                <h3 class="text-gray-900 dark:text-white font-semibold mb-2 flex items-center gap-2">
+                <span>📅</span> Événements
+                </h3>
+                <p class="text-gray-600 dark:text-gray-300 text-sm">
+                Participe à nos tournois rétro, expos, LANs et défis communautaires en ligne.
+                </p>
+            </div>
+        </div>
+    </div>
+    <div class="p-8 bg-gray-100 text-center dark:bg-gray-800 dark:text-white transition-colors duration-500">
+        <div class="flex items-center justify-center mb-3">
+        <span class="text-xl">📧</span>
+        <h3 class="font-medium">Reste connecté avec la newsletter!</h3>
+        </div>
+        <form class="pb-3 flex flex-col md:flex-row w-full md:w-1/2 mx-auto">
+            <input
+            type="email"
+            placeholder="Ton email"
+            class="flex-1 px-3 py-2 rounded-md md:rounded-l-md md:rounded-r-none dark:bg-gray-800 dark:border dark:border-gray-200 placeholder-gray-400 text-gray-100 focus:outline-none focus:ring-2 focus:ring-yellow-400 mb-2 md:mb-0"
+            />
+            <button
+            type="submit"
+            class="px-4 py-2 bg-yellow-400 text-gray-900 font-semibold rounded-md md:rounded-l-none md:rounded-r-md hover:bg-yellow-500 transition-colors"
+            >
+            S’inscrire
+            </button>
+        </form>
+
+    </div>
+    <footer class="p-5 dark:bg-gray-900">
+        <p class="text-center text-gray-600 dark:text-gray-300">Merci de soutenir Pixelia!</p>
+    </footer>
+</body>
+</html>
